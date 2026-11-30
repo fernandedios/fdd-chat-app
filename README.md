@@ -1,4 +1,4 @@
-FDD Concept: Chat/Messaging Application
+Group and Character AI Chat
 =========
 
 > Persona 5 Inspired Chat App
